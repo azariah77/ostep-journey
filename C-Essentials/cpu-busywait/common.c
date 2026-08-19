@@ -8,7 +8,7 @@ static double GetTime(void){
 }
 void Spin(int seconds){
 	double start_time=GetTime();
-        while((GetTime()-start_time)<(double)seconds){
+    while((GetTime()-start_time)<(double)seconds){
 		;
 	}
 }
