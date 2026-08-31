@@ -1,12 +1,12 @@
 #include<stdio.h>
 #include<unistd.h>
 #include<stdlib.h>
-#include "common.h"
-
+#include "../common/common.h"
+#include<assert.h>
 int main(int argc,char* argv[])
 {
-int *p=malloc(size(int));
-assert(p!=null);
+int *p=malloc(sizeof(int));
+assert(p!=NULL);
 printf("(%d) address pointed to by p: %p\n",getpid(),p);
 *p=0;
 while(1){
